@@ -20,9 +20,9 @@
   "haber_saklama_suresi_saat": 24,
   "son_arşiv_temizligi": "2026-11-24T13:44:40.104208+00:00",
   "temizlikte_silinen_haber": 144,
-  "sorgu_imleci": 100,
-  "son_tarama": "2026-12-16T07:09:19.477344+00:00",
-  "son_calismada_yeni_haber": 91,
-  "son_calismada_basarili_sorgu": 77,
-  "son_calismada_hatali_sorgu": 3
+  "sorgu_imleci": 180,
+  "son_tarama": "2026-12-16T08:06:16.962652+00:00",
+  "son_calismada_yeni_haber": 59,
+  "son_calismada_basarili_sorgu": 72,
+  "son_calismada_hatali_sorgu": 8
 }
